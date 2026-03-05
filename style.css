@@ -1,0 +1,187 @@
+body {
+    font-family: Arial;
+    background-color: #f4f4f4;
+    text-align: center;
+
+    /* Added background gradient */
+    background: linear-gradient(120deg,#84fab0,#8fd3f4);
+}
+
+/* Existing container */
+.container {
+    margin-top: 100px;
+
+    /* Added dashboard style */
+    background: white;
+    padding: 40px;
+    width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px rgba(0,0,0,0.2);
+}
+
+h1 {
+    color: #2c3e50;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    cursor: pointer;
+
+    /* Added animation */
+    border-radius: 5px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #2980b9;
+    transform: scale(1.05);
+}
+
+/* New feature: dashboard cards */
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin-top:30px;
+}
+
+.card{
+    background:#ffffff;
+    padding:20px;
+    width:120px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    font-weight:bold;
+}
+
+/* Logout button */
+
+.logout{
+    margin-top:20px;
+    background:#e74c3c;
+}
+
+.logout:hover{
+    background:#c0392b;
+}
+
+/* Message styling */
+
+#message{
+    margin-top:20px;
+    font-size:18px;
+    color:green;
+    font-weight:bold;
+}
+/* Background Image */
+
+body{
+    background-image: url("https://images.unsplash.com/photo-1498050108023-c5249f4df085");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+/* Dashboard Color Change */
+
+.container{
+    background: rgba(255,255,255,0.85);
+    backdrop-filter: blur(5px);
+}
+body::before{
+content:"";
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.3);
+z-index:-1;
+}
+/* Background image */
+
+body{
+    background-image: url("https://images.unsplash.com/photo-1518770660439-4636190af475");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+/* Remove white dashboard background but keep background image */
+
+.container{
+    background: transparent !important;
+}
+.container{
+    background: transparent !important;
+    box-shadow: none !important;
+}
+.container h1{
+    color:white;
+}
+
+.container p{
+    color:#f2f2f2;
+}
+body{
+background-image:url("https://images.unsplash.com/photo-1518770660439-4636190af475");
+background-size:cover;
+background-position:center;
+font-family:Arial;
+}
+
+/* Center login box */
+
+.login-box{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+background:rgba(255,255,255,0.9);
+padding:40px;
+border-radius:10px;
+text-align:center;
+width:300px;
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+.login-box input{
+width:90%;
+padding:10px;
+margin:10px;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+.login-box button{
+padding:10px 20px;
+background:#3498db;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+.login-box button:hover{
+background:#2980b9;
+}
+.container{
+margin-top:100px;
+
+/* light background color */
+background: rgba(255,255,255,0.85);
+
+padding:40px;
+width:450px;
+margin-left:auto;
+margin-right:auto;
+border-radius:10px;
+
+/* soft shadow */
+box-shadow:0px 5px 15px rgba(0,0,0,0.2);
+}
